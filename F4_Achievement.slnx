@@ -1,0 +1,7 @@
+<Solution>
+  <Project Path="F4_Achievement.Application/F4_Achievement.Application.csproj" />
+  <Project Path="F4_Achievement.Domain/F4_Achievement.Domain.csproj" />
+  <Project Path="F4_Achievement.Infra/F4_Achievement.Infra.csproj" />
+  <Project Path="F4_Achievement.Tests/F4_Achievement.Tests.csproj" Id="f121cbdd-c563-47ce-bf9c-69631e9bf5c7" />
+  <Project Path="F4_Achievement/F4_Achievement.csproj" />
+</Solution>
