@@ -97,6 +97,15 @@ builder.Services.AddMassTransit(x =>
     });
 });
 
+// Repositories
+builder.Services.AddScoped<IPlayerAchievementRepository, PlayerAchievementRepository>();
+builder.Services.AddScoped<IPlayerProfileRepository, PlayerProfileRepository>();
+
+// Services
+builder.Services.AddScoped<IAchievementProcessorService, AchievementProcessorService>();
+builder.Services.AddScoped<IPlayerAchievementService, PlayerAchievementService>();
+builder.Services.AddScoped<IPlayerProfileService, PlayerProfileService>();
+
 var app = builder.Build();
 
 //if (app.Environment.IsDevelopment())

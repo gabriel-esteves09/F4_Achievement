@@ -13,6 +13,14 @@ namespace F4_Achievement.Infra.Repository
             _context = context;
         }
 
+        public async Task<IEnumerable<PlayerAchievement>> GetAllAsync()
+        {
+            return await _context.Achievements
+                .AsNoTracking()
+                .OrderByDescending(p => p.ProcessedAt)
+                .ToListAsync();
+        }
+
         public async Task<IEnumerable<PlayerAchievement>> GetByUserIdAsync(Guid userId)
         {
             return await _context.Achievements
